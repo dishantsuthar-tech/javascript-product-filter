@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Filter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <div class="top">
+        <div class="search-box">
+          <input
+            id="inp"
+            type="text"
+            placeholder="Search products..."
+            aria-label="Search products"
+          />
+        </div>
+
+        <div class="category">
+          <button class="category-btn active" data-category="all">
+            All Products
+          </button>
+
+          <button class="category-btn" data-category="electronics">
+            Electronics
+          </button>
+
+          <button class="category-btn" data-category="clothes">Clothes</button>
+
+          <button class="category-btn" data-category="home-gadgets">
+            Home Gadgets
+          </button>
+
+          <button class="category-btn" data-category="workout">Workout</button>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="items" data-category="electronics">
+          <h2>Samsung Galaxy M14</h2>
+          <p>Price: $149</p>
+          <p>Des: Powerful battery with smooth performance</p>
+        </div>
+
+        <div class="items" data-category="clothes">
+          <h2>Oversized T-Shirt</h2>
+          <p>Price: $32</p>
+          <p>Des: Premium cotton casual wear</p>
+        </div>
+
+        <div class="items" data-category="home-gadgets">
+          <h2>Smart LED Bulb</h2>
+          <p>Price: $18</p>
+          <p>Des: Smart lighting with multiple colors</p>
+        </div>
+
+        <div class="items" data-category="workout">
+          <h2>Adjustable Dumbbells</h2>
+          <p>Price: $45</p>
+          <p>Des: Perfect for home workout sessions</p>
+        </div>
+
+        <div class="items" data-category="electronics">
+          <h2>Wireless Headphones</h2>
+          <p>Price: $55</p>
+          <p>Des: Deep bass with noise cancellation</p>
+        </div>
+
+        <div class="items" data-category="clothes">
+          <h2>Classic Denim Jeans</h2>
+          <p>Price: $40</p>
+          <p>Des: Stylish and comfortable everyday jeans</p>
+        </div>
+
+        <div class="items" data-category="home-gadgets">
+          <h2>Digital Alarm Clock</h2>
+          <p>Price: $25</p>
+          <p>Des: Modern display with temperature indicator</p>
+        </div>
+
+        <div class="items" data-category="workout">
+          <h2>Fitness Yoga Mat</h2>
+          <p>Price: $20</p>
+          <p>Des: Anti-slip mat for yoga and exercise</p>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
